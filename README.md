@@ -49,6 +49,11 @@ The following MLflow images show the experiment comparison and model registry st
 
 ![MLflow model registry staging](reports/images/mlflow_model_registry_staging.png)
 
+![Evidently drift summary](reports/images/data_drift_summary.png)
+
+
+*Two of 18 columns (11.1%) showed drift; this is below the 50% threshold for overall dataset drift.*
+
 ## Setup
 
 Use Python 3.13. Open a terminal in the `churn-project` directory and create an environment:
