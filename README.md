@@ -41,6 +41,14 @@ The tuned XGBoost test evaluation reported **0.308 precision** and **0.965 recal
 
 The API uses a separately trained class-weighted Logistic Regression model. Its threshold is selected on validation data by maximizing estimated outreach value using the project assumptions of $8,000 benefit for a contacted churner and $500 cost for each contacted customer. The saved threshold is **0.22**. `evaluate.py` reports validation metrics for this API model, so the notebook’s XGBoost test results remain the one final test report.
 
+## Model tracking visuals
+
+The following MLflow images show the experiment comparison and model registry staging completed during the project.
+
+![MLflow experiment comparison](reports/images/mlflow_experiment_comparison.png)
+
+![MLflow model registry staging](reports/images/mlflow_model_registry_staging.png)
+
 ## Setup
 
 Use Python 3.13. Open a terminal in the `churn-project` directory and create an environment:
