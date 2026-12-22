@@ -56,7 +56,7 @@ The following MLflow images show the experiment comparison and model registry st
 
 *Two of 18 columns (11.1%) showed drift; this is below the 50% threshold for overall dataset drift.*
 
-[Download the full drift report](reports/data_drift_report.html)
+[View the interactive drift report](https://aaradhya2712.github.io/churn-project/reports/data_drift_report.html)
 
 ## Setup
 
