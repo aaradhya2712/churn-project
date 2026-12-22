@@ -6,6 +6,8 @@ This project uses telecom customer records to estimate which customers may leave
 
 The analysis compares Logistic Regression, class-weighted Logistic Regression, class-weighted Random Forest, XGBoost, and Logistic Regression with SMOTE. The final notebook evaluation uses tuned XGBoost on the held-out test set. The API serves a separate class-weighted Logistic Regression pipeline and reports its performance on validation data.
 
+[View the notebook in nbviewer](https://nbviewer.org/github/aaradhya2712/churn-project/blob/main/notebooks/EDA.ipynb)
+
 ## Project structure
 
 ```text
@@ -53,6 +55,8 @@ The following MLflow images show the experiment comparison and model registry st
 
 
 *Two of 18 columns (11.1%) showed drift; this is below the 50% threshold for overall dataset drift.*
+
+[Download the full drift report](reports/data_drift_report.html)
 
 ## Setup
 
