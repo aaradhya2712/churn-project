@@ -1,0 +1,11 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local MLflow and notebook state
+mlruns/
+mlflow.db
+.ipynb_checkpoints/
